@@ -1,0 +1,48 @@
+.feature--vine {
+  background: var(--bg-black);
+}
+
+.feature__grid--reverse {
+  grid-template-columns: 1fr 1fr;
+}
+
+.vine-network {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: 22px;
+  border: 1px solid var(--glass-border);
+  background:
+    radial-gradient(circle at 30% 30%, rgba(128, 196, 28, 0.12), transparent 60%),
+    var(--bg-forest);
+  overflow: hidden;
+  padding: 20px;
+}
+
+.vine-network svg {
+  width: 100%;
+  height: 100%;
+}
+
+.vine-network__labels {
+  position: absolute;
+  inset: 20px;
+}
+
+.vine-network__labels span {
+  position: absolute;
+  transform: translate(-50%, 10px);
+  font-family: var(--font-display);
+  font-size: 0.62rem;
+  letter-spacing: 0.02em;
+  color: var(--gray);
+  white-space: nowrap;
+  background: rgba(5, 8, 5, 0.6);
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+@media (max-width: 900px) {
+  .feature--vine .feature__grid--reverse > *:first-child {
+    order: 0;
+  }
+}

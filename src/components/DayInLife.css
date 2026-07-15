@@ -1,0 +1,65 @@
+.day {
+  background: linear-gradient(180deg, var(--bg-forest), var(--bg-black) 60%);
+}
+
+.day__header {
+  max-width: 560px;
+  margin-bottom: 64px;
+}
+
+.day__header h2 {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  margin-top: 16px;
+}
+
+.day__list {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.day-moment {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(28px, 5vw, 60px);
+  align-items: center;
+}
+
+.day-moment--reverse {
+  grid-template-columns: 1.1fr 0.9fr;
+}
+
+.day-moment--reverse .day-moment__image {
+  order: 2;
+}
+
+.day-moment__image {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+}
+
+.day-moment__image .atmos-bg {
+  filter: saturate(1.1) brightness(0.85);
+}
+
+.day-moment__copy h3 {
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  margin: 14px 0 12px;
+}
+
+.day-moment__copy p {
+  font-size: 1rem;
+  max-width: 420px;
+}
+
+@media (max-width: 800px) {
+  .day-moment,
+  .day-moment--reverse {
+    grid-template-columns: 1fr;
+  }
+  .day-moment--reverse .day-moment__image {
+    order: 0;
+  }
+}

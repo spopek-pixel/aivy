@@ -1,0 +1,70 @@
+.canopy {
+  position: relative;
+  overflow: hidden;
+  min-height: 90vh;
+  display: flex;
+  align-items: flex-end;
+}
+
+.canopy__image-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.canopy__image-wrap .atmos-bg {
+  filter: saturate(1.1) brightness(0.75);
+}
+
+.canopy__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, var(--bg-black) 8%, rgba(5, 8, 5, 0.55) 55%, rgba(5, 8, 5, 0.3) 100%);
+}
+
+.canopy__content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.canopy__content h2 {
+  font-size: clamp(2.1rem, 4vw, 3.2rem);
+  max-width: 640px;
+  margin: 16px 0 16px;
+}
+
+.canopy__body {
+  max-width: 520px;
+  font-size: 1.05rem;
+  margin-bottom: 34px;
+}
+
+.canopy__stats {
+  display: flex;
+  gap: clamp(24px, 5vw, 56px);
+  margin-bottom: 34px;
+  flex-wrap: wrap;
+}
+
+.canopy__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.canopy__stat-value {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  color: var(--lime-soft);
+}
+
+.canopy__stat-label {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.canopy__list {
+  max-width: 640px;
+}
